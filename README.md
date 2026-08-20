@@ -64,7 +64,7 @@
 
 ```bash
 # 1. Клонируйте репозиторий
-git clone https://github.com/<ВАШ_ЛОГИН>/solar-system.git
+git clone https://github.com/AlexusTdV/solar-system.git
 cd solar-system
 
 # 2. Установите зависимости
